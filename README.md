@@ -12,7 +12,7 @@ Atelier is a modern salon website designed for premium salons, beauty studios, a
 
 ## 🌐 Live Demo
 
-![Live Demo](https://atelier-salon-demo.vercel.app/)
+[View the live demo](https://atelier-salon-demo.vercel.app/)
 
 ---
 
