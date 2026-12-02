@@ -10,6 +10,12 @@ Atelier is a modern salon website designed for premium salons, beauty studios, a
 
 ---
 
+## 🌐 Live Demo
+
+![Live Demo](https://atelier-salon-demo.vercel.app/)
+
+---
+
 ## 🎨 Design Direction
 
 The visual system emphasizes a high-end, luxury salon aesthetic:
@@ -114,12 +120,6 @@ pnpm preview
 ## 📸 Screenshots
 
 ![Atelier Hero](./docs/screenshots/atelier-hero.png)
-
----
-
-## 🌐 Live Demo
-
-Live demo: Coming soon
 
 ---
 
